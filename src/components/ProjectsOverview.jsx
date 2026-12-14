@@ -1,21 +1,9 @@
 import React from 'react';
 import { DoodleSpiral, DoodleArrow } from './Doodles';
-import gradeCompassImg from '../assets/ui/grade_compass_mobile.png';
 import nagarSudharImg from '../assets/ui/nagar_sudhar_mobile.png';
 import unnatiImg from '../assets/ui/unnati_portal_1.png';
 
 const previewItems = [
-  {
-    id: 'grade-compass',
-    title: 'Grade Compass',
-    category: 'Personal Project • Built from Scratch',
-    tag: 'Academic Calculator',
-    description: 'A MAKAUT-focused academic calculator that helps students track internal marks and estimate the End-Semester Examination score needed for target grades.',
-    color: 'from-emerald-500/20 to-teal-500/10',
-    accent: '#10B981',
-    badge: 'MAKAUT Calc',
-    image: gradeCompassImg,
-  },
   {
     id: 'nagar-sudhar',
     title: 'Nagar Sudhar',

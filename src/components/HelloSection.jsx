@@ -1,14 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { DoodleArrow, DoodleUnderline, DoodleSparkle, DoodleAuthenticOrbits } from './Doodles';
-import profileImg from '../assets/profile.jpg';
+import artwork from '../assets/hero-knot.webp';
 
 export default function HelloSection() {
   return (
     <section id="about" className="relative w-full bg-warm-sand text-charcoal py-20 sm:py-28 px-6 sm:px-12 border-b border-warm-border">
       <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-12 sm:gap-16 items-center">
         
-        {/* Left Column: Dribbble Editorial Portrait with Vector Doodles & Traits */}
+        {/* Left column: artwork with vector doodles */}
         <div className="md:col-span-5 flex flex-col items-center justify-center relative select-none py-4">
           
           {/* Hand-drawn note "hey there!" with arrow */}
@@ -82,7 +82,7 @@ export default function HelloSection() {
               <DoodleSparkle className="w-5 h-5 text-doodle-blue" delay={0.6} />
             </div>
 
-            {/* Center Oval Portrait: Exact 1:1 geometry (width=44.78%, height=69.41%, left=23.26%, top=16.92%) */}
+            {/* Center artwork */}
             <div
               className="absolute rounded-[50%] overflow-hidden bg-[#E2DCD4] shadow-md flex items-center justify-center group z-10"
               style={{
@@ -93,8 +93,8 @@ export default function HelloSection() {
               }}
             >
               <img
-                src={profileImg}
-                alt="Aditya Thakur"
+                src={artwork}
+                alt=""
                 className="w-full h-full object-cover object-top contrast-110 brightness-100 group-hover:scale-105 transition-all duration-700"
               />
               {/* Soft subtle bottom vignette */}
@@ -106,7 +106,7 @@ export default function HelloSection() {
 
           </div>
 
-          {/* Subscript tag under photo */}
+          {/* Location */}
           <div className="mt-3 flex items-center gap-2">
             <span className="font-script text-doodle-blue text-lg">
               ~ Aditya Thakur &bull; Kolkata, IN
@@ -138,8 +138,8 @@ export default function HelloSection() {
             </p>
             <p>
               I have worked on hackathon projects such as <em className="font-serif italic font-semibold text-charcoal">Nagar Sudhar</em> and{' '}
-              <em className="font-serif italic font-semibold text-charcoal">Unnati Portal</em>, and I also built{' '}
-              <em className="font-serif italic font-semibold text-charcoal">Grade Compass</em> independently from scratch.
+              <em className="font-serif italic font-semibold text-charcoal">Unnati Portal</em>. I also worked on{' '}
+              <em className="font-serif italic font-semibold text-charcoal">InfraAudit AI</em> for highway project document review.
             </p>
           </div>
 
